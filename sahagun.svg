@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <pattern id="brick" width="40" height="20" patternUnits="userSpaceOnUse">
+      <rect width="40" height="20" fill="#b9603f"/>
+      <path d="M0 0H40M0 10H40M10 0V10M30 10V20" stroke="#d98d6c" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="arch" x="450" width="60" height="100" patternUnits="userSpaceOnUse">
+      <path d="M14 82V42a16 16 0 0 1 32 0V82Z" fill="#17324d"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="600" fill="#dcecf5"/>
+  <circle cx="960" cy="140" r="58" fill="#e9b233"/>
+  <path d="M0 440Q300 390 620 430T1200 410V600H0Z" fill="#e9b233" fill-opacity=".65"/>
+  <path d="M0 500Q400 450 800 495T1200 480V600H0Z" fill="#2f7f74"/>
+  <path d="M430 100L600 40L770 100Z" fill="#8c4329"/>
+  <rect x="450" y="100" width="300" height="400" fill="url(#brick)"/>
+  <rect x="450" y="100" width="300" height="300" fill="url(#arch)"/>
+  <path d="M440 100H760M440 200H760M440 300H760M440 400H760" stroke="#8c4329" stroke-width="12"/>
+  <path d="M750 380H970V500H750Z" fill="url(#brick)"/>
+  <path d="M735 382L770 320H950L990 382Z" fill="#8c4329"/>
+  <path d="M230 400H450V500H230Z" fill="url(#brick)"/>
+  <path d="M210 402L250 345H450V402Z" fill="#8c4329"/>
+  <path d="M570 500V445a30 30 0 0 1 60 0V500Z" fill="#17324d"/>
+  <path d="M600 500C590 540 480 550 420 600H700C690 560 640 540 630 500Z" fill="#dcecf5"/>
+  <path d="M0 555C180 500 250 610 420 560S690 520 830 560S1050 590 1200 530" fill="none" stroke="#b3264f" stroke-width="9" stroke-linecap="round"/>
+</svg>
